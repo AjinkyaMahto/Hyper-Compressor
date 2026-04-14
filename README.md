@@ -1,1 +1,1 @@
-# Hyper-Compressor
+# HyperCompressor
